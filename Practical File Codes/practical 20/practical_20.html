@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corrected College Website</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.5; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 24px; background-color: #1d3557; color: #ffffff;
+    }
+    nav a { color: #ffffff; margin-left: 16px; text-decoration: none; }
+    .grid { display: flex; gap: 16px; padding: 24px; flex-wrap: wrap; }
+    .card { flex: 1 1 250px; border: 1px solid #ccc; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara Engineering College</h1>
+    <nav id="primary-nav">
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+    </nav>
+  </header>
+  <main class="grid">
+    <section id="about" class="card">
+      <h2>About Campus</h2>
+      <img src="campus.png" alt="Main academic block" width="240" height="140">
+      <p>Accredited engineering institution with modern computing labs.</p>
+    </section>
+    <section id="courses" class="card">
+      <h2>Programs Offered</h2>
+      <p>B.E. in CSE, ECE, and Mechanical Engineering.</p>
+    </section>
+  </main>
+</body>
+</html>
