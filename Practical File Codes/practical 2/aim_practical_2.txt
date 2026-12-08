@@ -1,0 +1,2 @@
+AIM : Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+Learning outcome : Learned the standard HTML5 document boilerplate and how to structure content cleanly using headings, paragraphs, text-formatting tags, HTML comments, and internal, mailto, and external hyperlinks.

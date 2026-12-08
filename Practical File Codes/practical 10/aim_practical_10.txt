@@ -1,0 +1,2 @@
+AIM : Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+Learning outcome : Gained practical skills in building inclusive, keyboard-friendly webpages using semantic landmarks, skip-navigation links, meaningful alt text, explicit form labels, focus indicators, and ARIA attributes.

@@ -1,0 +1,2 @@
+AIM : A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+Learning outcome : Gained proficiency in building interactive HTML5 data collection forms using text inputs, password fields, radio buttons, checkboxes, <select>/<optgroup> dropdowns, text areas, labels, and action buttons.

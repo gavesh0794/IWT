@@ -1,0 +1,2 @@
+AIM : Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+Learning outcome : Learned to add motion and interactive polish to web UI components using CSS 2D transforms (translateY, scale, rotate), smooth property transitions, and multi-step @keyframes animations.

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal - Gavesh</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; color: #1a1a1a; }
+    .skip-link { position: absolute; left: -999px; background: #000; color: #fff; }
+    .skip-link:focus { position: static; display: inline-block; padding: 6px; }
+    a:focus-visible, button:focus-visible, input:focus-visible,
+    textarea:focus-visible { outline: 3px solid #ffbf47; outline-offset: 2px; }
+    header, main, footer { max-width: 780px; margin: 12px auto; padding: 10px; }
+    nav a { margin-right: 16px; }
+    fieldset { padding: 12px; border: 1px solid #555; }
+    label { display: block; font-weight: bold; margin-top: 6px; }
+    .profile { display: flex; align-items: center; gap: 14px; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header>
+    <h1>Chitkara Accessible Student Portal</h1>
+    <nav aria-label="Primary Navigation">
+      <a href="#profile">Student Info</a>
+      <a href="#feedback">Student Feedback</a>
+    </nav>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section id="profile" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Student Details</h2>
+      <div class="profile">
+        <img src="student.png" width="84" height="84"
+             alt="Student profile avatar of Gavesh">
+        <div>
+          <p><strong>Name:</strong> Gavesh<br>
+             <strong>Roll No:</strong> 2610990794</p>
+        </div>
+      </div>
+    </section>
+    <section id="feedback" aria-labelledby="form-heading">
+      <h2 id="form-heading">Accessible Feedback Form</h2>
+      <form onsubmit="event.preventDefault();
+                      document.getElementById('live-status').textContent=
+                      'Thank you, Gavesh! Feedback received.';">
+        <fieldset>
+          <legend>Student Details &amp; Feedback</legend>
+          <label for="stu-name">Full Name (required)</label>
+          <input type="text" id="stu-name" name="stu-name" value="Gavesh" required
+                 aria-required="true" aria-describedby="name-hint">
+          <small id="name-hint">Enter name as printed on your ID card.</small>
+          <label for="stu-msg">Comments</label>
+          <textarea id="stu-msg" name="stu-msg" rows="2" required></textarea>
+          <button type="submit">Send Feedback</button>
+        </fieldset>
+      </form>
+      <p id="live-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Chitkara University Accessibility Portal | Gavesh</p>
+  </footer>
+</body>
+</html>

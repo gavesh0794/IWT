@@ -1,0 +1,2 @@
+AIM : Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+Learning outcome : Learned to apply core UI/UX design principles—clear navigation bars, grouped content cards, notice alerts, intuitive buttons, and instant user feedback messages—to improve webpage usability.

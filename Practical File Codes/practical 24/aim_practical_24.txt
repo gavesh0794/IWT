@@ -1,0 +1,2 @@
+AIM : Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+Learning outcome : Successfully integrated HTML5 semantics, SEO metadata, CSS3 styling/animations, accessibility focus rules, Bootstrap 5 components, optimization, and deployment preparation into a cohesive portfolio mini project.

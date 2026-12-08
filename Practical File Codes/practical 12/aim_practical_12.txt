@@ -1,0 +1,2 @@
+AIM : Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+Learning outcome : Understood how CSS element, class, ID, attribute, and combinator selectors target DOM nodes, how selector specificity determines precedence, and how implicit and explicit inheritance work.

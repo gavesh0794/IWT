@@ -1,0 +1,2 @@
+AIM : Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+Learning outcome : Understood search engine optimization (SEO) fundamentals and learned how to configure page titles, meta tags (description, keywords, author, robots, Open Graph), canonical links, and favicons in an HTML5 document.

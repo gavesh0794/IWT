@@ -1,0 +1,2 @@
+AIM : Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Learning outcome : Learned how to organize structured information in webpages using unordered, ordered, and nested lists, multi-column HTML tables with headers and captions, and section navigation links.

@@ -1,0 +1,2 @@
+AIM : Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+Learning outcome : Gained hands-on familiarity with Bootstrap 5's 12-column responsive grid system, breakpoint column classes (col-*, col-md-*, col-lg-*), gutters, and utility classes for rapid layout prototyping.

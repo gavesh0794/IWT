@@ -1,0 +1,2 @@
+AIM : Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+Learning outcome : Learned how to build adaptive, aligned, and wrapping multi-card catalogues using CSS Flexbox properties including display: flex, flex-direction, flex-wrap, justify-content, align-items, gap, and flex sizing.

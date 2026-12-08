@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors, Specificity &amp; Inheritance - Gavesh</title>
+  <style>
+    /* Inheritance: font-family & color inherit to child text elements */
+    body { font-family: Arial, sans-serif; color: #222222; margin: 24px; }
+    /* Element selector (Specificity: 0,0,1) */
+    p { color: #555555; }
+    /* Class selector (Specificity: 0,1,0) */
+    .highlight { color: #1b5e20; font-weight: bold; }
+    /* ID selector (Specificity: 1,0,0) overrides class and element */
+    #profile-title { color: #8e0000; border-bottom: 2px solid #8e0000; }
+    /* Attribute selectors */
+    a[target="_blank"] { color: #0d47a1; text-decoration: none; font-weight: bold; }
+    input[type="email"] { border: 1px solid #0d47a1; padding: 6px; width: 280px; }
+    /* Combined selectors: descendant, child (>), adjacent sibling (+) */
+    .profile-card p { line-height: 1.5; }
+    .skill-list > li { margin-bottom: 4px; }
+    h2 + p { font-style: italic; }
+    /* Explicit inheritance of border (not inherited by default) */
+    .parent-box { border: 2px solid #455a64; padding: 12px; }
+    .child-box { border: inherit; padding: 8px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1 id="profile-title" class="highlight">Student Profile: Gavesh</h1>
+  <div class="profile-card">
+    <h2>Academic Summary</h2>
+    <p>Roll No: 2610990794 | Semester 1 (Styled via h2 + p sibling selector)</p>
+    <p class="highlight">Branch: B.E. CSE (Class selector beats Element selector)</p>
+    <h3>Core Skills (Child Selector)</h3>
+    <ul class="skill-list">
+      <li>HTML5 &amp; CSS3</li>
+      <li>Problem Solving</li>
+    </ul>
+    <div class="parent-box">
+      Parent Container
+      <div class="child-box">Inherits border using <code>border: inherit</code></div>
+    </div>
+    <p>
+      GitHub: <a href="https://github.com/gavesh0794" target="_blank">gavesh0794</a>
+    </p>
+    <label for="stu-email">Contact:</label>
+    <input type="email" id="stu-email" value="gavesh0794.becse26@chitkara.edu.in">
+  </div>
+</body>
+</html>

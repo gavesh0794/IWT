@@ -1,0 +1,2 @@
+AIM : Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+Learning outcome : Learned how to assemble a complete responsive portal interface combining Bootstrap 5 collapsible Navbar navigation, grid rows/columns, cards, styled form controls, and button components.

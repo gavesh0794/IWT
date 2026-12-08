@@ -1,0 +1,2 @@
+AIM : Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+Learning outcome : Learned to enforce client-side input validation natively in HTML5 using attributes such as required, pattern, min, max, minlength, maxlength, and specific input types (email, tel, url), alongside :valid/:invalid CSS styling.

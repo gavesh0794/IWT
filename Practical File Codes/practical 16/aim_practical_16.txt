@@ -1,0 +1,2 @@
+AIM : Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+Learning outcome : Learned how to style dynamic user interactions with CSS pseudo-classes (:hover, :active, :focus-visible, :nth-child) and inject decorative or functional content without modifying HTML using ::before, ::after, and ::first-letter.

@@ -1,0 +1,2 @@
+AIM : Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+Learning outcome : Learned the differences and use cases of inline, internal, and external CSS stylesheets while applying CSS selectors, color formats (hex, RGB, named), relative/absolute units (px, em, rem, %), and typography rules.

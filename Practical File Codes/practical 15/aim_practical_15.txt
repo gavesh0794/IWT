@@ -1,0 +1,2 @@
+AIM : A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+Learning outcome : Gained experience developing mobile-first responsive webpages using viewport units (vh, vw), relative typography units (rem, em), CSS Grid, and media query breakpoints across mobile, tablet, and desktop screens.
